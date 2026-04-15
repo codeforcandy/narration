@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KB Narration — Index</title>
+<meta name="description" content="Index of KB Narration pages.">
+<style>
+:root {
+  --bg:        oklch(0.16 0.010 260);
+  --bg-elev:   oklch(0.21 0.012 260);
+  --bg-hi:     oklch(0.26 0.014 260);
+  --fg:        oklch(0.95 0.004 260);
+  --fg-mid:    oklch(0.78 0.007 260);
+  --fg-dim:    oklch(0.55 0.010 260);
+  --border:    oklch(0.32 0.012 260);
+  --accent:    oklch(0.80 0.16 65);
+  --cool:      oklch(0.76 0.13 200);
+  --shadow:    0 1px 0 oklch(1 0 0 / 0.04) inset, 0 8px 24px oklch(0 0 0 / 0.25);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+body { display: flex; align-items: center; justify-content: center; padding: 2rem 1.25rem; }
+main { width: 100%; max-width: 640px; }
+
+/* Gate */
+.gate {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.gate h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.gate p {
+  margin: 0 0 1.25rem;
+  color: var(--fg-mid);
+  font-size: 0.9rem;
+}
+.gate form { display: flex; gap: 0.5rem; }
+.gate input[type="password"] {
+  flex: 1;
+  padding: 0.7rem 0.85rem;
+  background: var(--bg-hi);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+  transition: border-color 120ms;
+}
+.gate input[type="password"]:focus { border-color: var(--accent); }
+.gate button {
+  padding: 0.7rem 1.1rem;
+  background: var(--accent);
+  color: oklch(0.16 0.010 260);
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 80ms;
+}
+.gate button:hover { transform: translateY(-1px); }
+.gate .err {
+  margin-top: 0.9rem;
+  color: oklch(0.72 0.18 25);
+  font-size: 0.85rem;
+  min-height: 1.1em;
+}
+
+/* Index */
+.header {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.header .sub { color: var(--fg-dim); font-size: 0.85rem; }
+.lock {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg-mid);
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+.lock:hover { color: var(--fg); border-color: var(--fg-dim); }
+
+ul.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+ul.list a {
+  display: block;
+  padding: 1rem 1.1rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: border-color 140ms, transform 140ms, background 140ms;
+}
+ul.list a:hover {
+  border-color: var(--accent);
+  background: var(--bg-hi);
+  transform: translateY(-1px);
+}
+ul.list .title { font-weight: 600; font-size: 0.98rem; }
+ul.list .file { display: block; color: var(--fg-dim); font-size: 0.78rem; font-family: ui-monospace, monospace; margin-top: 0.2rem; }
+
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section id="gate" class="gate">
+    <h1>KB Narration</h1>
+    <p>Enter password to continue.</p>
+    <form id="gate-form" autocomplete="off">
+      <input id="pw" type="password" placeholder="Password" autofocus>
+      <button type="submit">Unlock</button>
+    </form>
+    <div id="err" class="err"></div>
+  </section>
+
+  <section id="index" class="hidden">
+    <div class="header">
+      <div>
+        <h1>KB Narration</h1>
+        <div class="sub">Interactive briefs &amp; narrations</div>
+      </div>
+      <button class="lock" id="lock-btn" type="button">Lock</button>
+    </div>
+    <ul class="list">
+      <li><a href="signal-velocity-2026-04-15.html">
+        <span class="title">Signal Velocity — 2026-04-15</span>
+        <span class="file">signal-velocity-2026-04-15.html</span>
+      </a></li>
+      <li><a href="compounding-claude-code-setup.html">
+        <span class="title">How to Compound Your Claude Code Setup</span>
+        <span class="file">compounding-claude-code-setup.html</span>
+      </a></li>
+      <li><a href="unused-subscribed-tokens.html">
+        <span class="title">Unused Subscribed Tokens</span>
+        <span class="file">unused-subscribed-tokens.html</span>
+      </a></li>
+    </ul>
+  </section>
+</main>
+
+<script>
+const HASH = '4d1608c849f1a4968565d5019e500b9c3541f654c33ac9d096b610d27229499c';
+const KEY = 'kb-narration-unlocked';
+
+const gate = document.getElementById('gate');
+const index = document.getElementById('index');
+const form = document.getElementById('gate-form');
+const pw = document.getElementById('pw');
+const err = document.getElementById('err');
+
+async function sha256(s) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+function unlock() {
+  gate.classList.add('hidden');
+  index.classList.remove('hidden');
+}
+function lock() {
+  sessionStorage.removeItem(KEY);
+  index.classList.add('hidden');
+  gate.classList.remove('hidden');
+  pw.value = '';
+  pw.focus();
+}
+
+if (sessionStorage.getItem(KEY) === '1') unlock();
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  err.textContent = '';
+  const h = await sha256(pw.value);
+  if (h === HASH) {
+    sessionStorage.setItem(KEY, '1');
+    unlock();
+  } else {
+    err.textContent = 'Incorrect password.';
+    pw.select();
+  }
+});
+
+document.getElementById('lock-btn').addEventListener('click', lock);
+</script>
+</body>
+</html>
